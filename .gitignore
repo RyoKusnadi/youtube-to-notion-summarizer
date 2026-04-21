@@ -1,0 +1,11 @@
+# Environment variables — never commit real keys
+.env
+
+# Compiled binary
+yt-to-notion
+
+# Go build cache
+*.test
+
+# Claude Code local config
+.claude/
